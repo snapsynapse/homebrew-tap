@@ -3,8 +3,8 @@ class Guidecheck < Formula
 
   desc "Verify and scan AI-assistant instruction surfaces for hidden instructions"
   homepage "https://guidecheck.org/"
-  url "https://github.com/snapsynapse/guidecheck/archive/refs/tags/v2.0.0.tar.gz"
-  sha256 "3d38419a5ad60906cef526c4fead98150795834f9b854c6ba6c40248adcf8f84"
+  url "https://github.com/snapsynapse/guidecheck/archive/refs/tags/v2.1.0.tar.gz"
+  sha256 "2e24ed214d4a3b69d658436a6599c60669e9104fa3dc8e52a90813246db245b8"
   license "MIT"
 
   depends_on "python@3.13"
