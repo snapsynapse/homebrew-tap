@@ -8,21 +8,21 @@ class Agentlink < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/snapsynapse/agentlink/releases/download/v0.7.0/agentlink-darwin-arm64"
-      sha256 "fd2933926a3398ae29b2f9dd3eecdeed8c40c8f9171471147af5d743651b3021"
+      url "https://github.com/snapsynapse/agentlink/releases/download/v1.0.0/agentlink-darwin-arm64"
+      sha256 "9d81cf43f3ef37d8fcba249a2d7da4f40a9890c88ac49fc34ce04bf1fde86cf8"
     else
-      url "https://github.com/snapsynapse/agentlink/releases/download/v0.7.0/agentlink-darwin-amd64"
-      sha256 "fde1c7a9d621112a6c2c3aa1225a9142853b577593b38bef5418626fa531efda"
+      url "https://github.com/snapsynapse/agentlink/releases/download/v1.0.0/agentlink-darwin-amd64"
+      sha256 "33d6545ec709c760301d42d79c2f39230c19cd60e0a3834475f607cf596013f6"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/snapsynapse/agentlink/releases/download/v0.7.0/agentlink-linux-arm64"
-      sha256 "f9741feeb4c9fc1dbeb7e7bf5588a4fdada8b0c36e4d02123783a0ccef2ef4db"
+      url "https://github.com/snapsynapse/agentlink/releases/download/v1.0.0/agentlink-linux-arm64"
+      sha256 "34ab0fd1c20c3d0a6c08aded096b43c4daf5abfd54bb36658828abba2388404b"
     else
-      url "https://github.com/snapsynapse/agentlink/releases/download/v0.7.0/agentlink-linux-amd64"
-      sha256 "0910b2482d02cb0a724db784ff540ff0294e2c6be2e86737b1ae9cbca7cd948c"
+      url "https://github.com/snapsynapse/agentlink/releases/download/v1.0.0/agentlink-linux-amd64"
+      sha256 "d41cad29ca2b9484e0f45506383ff7bd9a1f923b56ae02764f0dae09f6935c0c"
     end
   end
 
