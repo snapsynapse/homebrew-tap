@@ -3,8 +3,8 @@ class Harnessie < Formula
 
   desc "Brain-agnostic agent harness with ownership and verification gates"
   homepage "https://harnessie.com/"
-  url "https://files.pythonhosted.org/packages/e8/fa/5320ade9b34bfd2ae0fdb6a2f5d82715b9092f6bf9cfb4e9fa7489a89178/harnessie-1.5.1.tar.gz"
-  sha256 "b26dcaed78237219e5408229f88327c335688a3659330f397e0eeb9dc7375c6a"
+  url "https://files.pythonhosted.org/packages/8c/50/7a3f0ce36688e8944802091d2fd9b029e0137149c349a43539e95db258e7/harnessie-1.6.0.tar.gz"
+  sha256 "3ff8d7035520b0fd26ebb7a65d260a52666adde17c187fec728db4d61dea3ede"
   license "Apache-2.0"
 
   depends_on "rust" => :build
@@ -42,7 +42,7 @@ class Harnessie < Formula
   end
 
   def install
-    virtualenv_install_with_resources
+    virtualenv_install_with_resources system_site_packages: false
   end
 
   test do
