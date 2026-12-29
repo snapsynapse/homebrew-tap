@@ -3,8 +3,8 @@ class Harnessie < Formula
 
   desc "Brain-agnostic agent harness with ownership and verification gates"
   homepage "https://harnessie.com/"
-  url "https://files.pythonhosted.org/packages/8c/50/7a3f0ce36688e8944802091d2fd9b029e0137149c349a43539e95db258e7/harnessie-1.6.0.tar.gz"
-  sha256 "3ff8d7035520b0fd26ebb7a65d260a52666adde17c187fec728db4d61dea3ede"
+  url "https://files.pythonhosted.org/packages/99/bc/31a81a43f97a0d390d200d970b1fb62d55253f1ebc92324c30b1f3a0bd86/harnessie-1.7.0.tar.gz"
+  sha256 "eef346c46747f1f0be8c8351b1b43a3ded1af5a2356835c3d763dc9a3d7da732"
   license "Apache-2.0"
 
   depends_on "rust" => :build
@@ -47,11 +47,11 @@ class Harnessie < Formula
 
   test do
     # Scaffold a project with the guided check skipped, then confirm the
-    # scaffold exists and the zero-dollar guided run reports ready.
+    # scaffold exists and the guided run passes the offline baseline.
     system bin/"harnessie", "init", "demo", "--no-verify"
     assert_path_exists testpath/"demo/config/models.yaml"
     output = shell_output("#{bin}/harnessie init demo 2>&1")
-    assert_match "You are ready", output
+    assert_match "2/2 eval baseline checks passed", output
 
     (testpath/"ownership/workspace").mkpath
     ownership = shell_output("#{bin}/harnessie --root #{testpath}/ownership ownership safe.txt --agent alice --json")
